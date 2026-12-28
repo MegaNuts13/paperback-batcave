@@ -1,0 +1,33 @@
+{
+  "buildTime": "2026-12-28T05:33:46.326Z",
+  "builtWith": {
+    "toolchain": "1.0.0-alpha.64",
+    "types": "1.0.0-alpha.64"
+  },
+  "repository": {
+    "name": "batcave-paperback",
+    "description": "BatCave source for Paperback 0.9"
+  },
+  "sources": [
+    {
+      "name": "BatCave",
+      "version": "0.1.0",
+      "icon": "icon.png",
+      "description": "Browse and read authorized English-language comic content from BatCave.",
+      "contentRating": "MATURE",
+      "developers": [
+        {
+          "name": "Community"
+        }
+      ],
+      "language": "en",
+      "badges": [],
+      "capabilities": [
+        1,
+        64,
+        4
+      ],
+      "id": "BatCave"
+    }
+  ]
+}
