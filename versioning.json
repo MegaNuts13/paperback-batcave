@@ -1,5 +1,5 @@
 {
-  "buildTime": "2026-12-28T13:33:11.393Z",
+  "buildTime": "2026-12-29T04:40:58.524Z",
   "builtWith": {
     "toolchain": "1.0.0-alpha.64",
     "types": "1.0.0-alpha.64"
@@ -11,7 +11,7 @@
   "sources": [
     {
       "name": "BatCave",
-      "version": "0.1.13",
+      "version": "0.1.15",
       "icon": "icon.png",
       "description": "Browse and read authorized English-language comic content from BatCave.",
       "contentRating": "MATURE",
